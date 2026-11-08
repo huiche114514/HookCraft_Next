@@ -1,6 +1,7 @@
 package cn.nanaki.hookcraft.client.modules;
 
 import cn.nanaki.hookcraft.client.misc.SendMessage;
+import net.minecraft.client.gui.GuiGraphicsExtractor;
 
 public abstract class Modules {
     public enum Category {
@@ -34,12 +35,12 @@ public abstract class Modules {
         SendMessage.sendMessage(getName(), getState());
     }
 
+    public void general() {
+    }
+
     public void tick() {
     }
 
-    public void render() {
-    }
-
-    public void general() {
+    public void render(GuiGraphicsExtractor guiGraphicsExtractor) {
     }
 }

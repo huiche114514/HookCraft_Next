@@ -8,8 +8,8 @@ import net.fabricmc.fabric.api.client.command.v2.ClientCommands;
 import net.fabricmc.fabric.api.client.command.v2.FabricClientCommandSource;
 
 public class CommandToggle {
-    public static void commands(CommandDispatcher<FabricClientCommandSource> dispatcher) {
-        dispatcher.register(
+    public static void commands(CommandDispatcher<FabricClientCommandSource> commandDispatcher) {
+        commandDispatcher.register(
                 ClientCommands.literal("hookcraft").then(ClientCommands.literal("toggle")
                         .then(ClientCommands.argument("module", StringArgumentType.word())
                                 .executes(ctx -> {
